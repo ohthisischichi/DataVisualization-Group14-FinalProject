@@ -18,7 +18,7 @@ ALLOWED_IMPORTS = {
     "json",
 }
 
-EXECUTE_TIMEOUT_SECONDS = 15
+EXECUTE_TIMEOUT_SECONDS = int(os.getenv("EXECUTE_TIMEOUT_SECONDS", "15"))
 
 # Logs config
 LOG_DB_PATH = os.getenv("LOG_DB_PATH", "storage/logs.db")

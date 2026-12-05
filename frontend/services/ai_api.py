@@ -8,6 +8,7 @@ from typing import Any
 
 import pandas as pd
 import requests
+from services.api_config import BACKEND_BASE_URL
 
 _BACKEND_DIR = Path(__file__).resolve().parents[2] / "backend"
 if str(_BACKEND_DIR) not in sys.path:
@@ -16,7 +17,6 @@ if str(_BACKEND_DIR) not in sys.path:
 from model_parsing import parse_model_output
 
 
-BACKEND_BASE_URL = "https://decidable-lumping-delighted.ngrok-free.dev"
 DATA_PATH = Path(__file__).resolve().parents[2] / "Data" / "processed" / "house_price_clean.csv"
 
 

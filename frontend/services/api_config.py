@@ -5,5 +5,5 @@ import os
 
 BACKEND_BASE_URL = os.getenv(
 	"BACKEND_BASE_URL",
-	"https://decidable-lumping-delighted.ngrok-free.dev",
+	"http://localhost:8000",
 ).rstrip("/")
